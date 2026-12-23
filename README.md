@@ -35,3 +35,9 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Publicar no GitHub Pages
+
+O workflow em `.github/workflows/deploy.yml` compila o site e publica o conteúdo
+de `dist` automaticamente a cada push para `main`. Em **Settings > Pages**,
+selecione **GitHub Actions** como origem de publicação.
